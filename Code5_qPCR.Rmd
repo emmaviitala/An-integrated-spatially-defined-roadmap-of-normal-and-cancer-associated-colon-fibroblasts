@@ -1,11 +1,3 @@
----
-title: "20260127_Viitala_et_al_qPCR"
-output: html_document
-date: "2026-01-27"
-editor_options: 
-  chunk_output_type: inline
----
-
 
 ```{r}
 library(tidyverse)
